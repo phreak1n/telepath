@@ -1,0 +1,8 @@
+[package]
+name = "telepath-log"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "telepath-log"
+path = "src/main.rs"

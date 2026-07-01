@@ -1,0 +1,11 @@
+[package]
+name = "telepath-notify"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+notify-rust = "4"
+
+[[bin]]
+name = "telepath-notify"
+path = "src/main.rs"

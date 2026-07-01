@@ -1,0 +1,13 @@
+[package]
+name = "telepath-irc-bridge"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rust-irc = { git = "https://github.com/phreak1n/rust-irc.git" }
+tokio = { version = "1", features = ["net", "io-util", "sync", "time", "rt-multi-thread", "macros", "signal"] }
+futures-util = "0.3"
+
+[[bin]]
+name = "telepath-irc-bridge"
+path = "src/main.rs"
